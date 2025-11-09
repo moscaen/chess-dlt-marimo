@@ -1,0 +1,12 @@
+[project]
+name = "dlt-marimo-chess"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "dlt[duckdb]>=1.18.2",
+    "duckdb>=1.4.1",
+    "marimo>=0.17.7",
+    "polars[pyarrow]>=1.35.2",
+]
